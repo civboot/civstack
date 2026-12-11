@@ -57,7 +57,7 @@ function M.run(fn)
     ctx.stdin, ctx.read = fd.stdin, fd.read
     fd.stdin:toNonblock()
 
-    -- send size request and wait until it is recieved
+    -- send size request and wait until it is received
     T.eq({true, 'forget'}, {ds.resume(szTh)})
     T.eq(szTh, t._waiting)
 
